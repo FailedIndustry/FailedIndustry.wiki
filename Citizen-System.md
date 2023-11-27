@@ -5,6 +5,8 @@ There will be a hunger & thirst bar, but they will probably never reach 0. It wi
 
 Food additionally needs to be easily accessible. Low-quality food will be prevalent and easily obtainable with simple time investments. Perhaps low-quality food will only fill up the hunger bar so far. For example, there could be fishing or grub hunting or foraging within the city and slums.
 
+# Ailments
+Diseases, disabilities, infections, and more will play a major part in the game. Low food and hunger will make this more prevalent.
 
 # Jobs
 A significant amount of the population will be employed by the autocracy to increase their power (mainly via manufacturing). The autocracy can choose how to compensate them, but it will most likely be with the currency they manufacture. There will be domestic markets and services to whatever extent the autocracy provides.
