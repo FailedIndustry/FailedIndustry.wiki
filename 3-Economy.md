@@ -1,6 +1,9 @@
 ## [The autocracy and base economic system](https://github.com/FailedIndustry/Industrial-Failure/wiki/Autocratic-Economy)
 The autocracy will be close to what a normal base economic system in a game will be (think vendors and such in other games). This means that they will be able to stabilize the economy to some extent with exports and imports and provide a consistent structure for jobs and progression.
 
+## Small production (see [Resistance Economy](https://github.com/FailedIndustry/Industrial-Failure/wiki/Resistance-Economy))
+Small production can be implemented in many places from legal small businesses that make beer to resistance economies that break or smelt down items for scrap and alloy to build makeshift weaponry.
+
 ## Currency
 Like all other goods, currency can be manufactured. Certain safeguards can be put into protecting against counterfeit currencies, but that will reduce the efficacy of printing money. There aren't limitations on currency. Resistance groups can make their own currencies, (optimally) digital means of using currency can be implemented or enforced for better tracking, there is no limitations on inflation, etc.
 
