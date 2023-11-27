@@ -5,6 +5,7 @@ The autocracy will be close to what a normal base economic system in a game will
 Like all other goods, currency can be manufactured. Certain safeguards can be put into protecting against counterfeit currencies, but that will reduce the efficacy of printing money. There aren't limitations on currency. Resistance groups can make their own currencies, (optimally) digital means of using currency can be implemented or enforced for better tracking, there is no limitations on inflation, etc.
 
 ## Economic Pipelines
+There is actual resource acquisition and manufacturing that will take work and time. Overall there will be a few stages: Raw resource gathering/mining/whatever, refinement, component crafting, and finally final item production. These should all have two methods of making this: artisanal and industrial; there will be inefficient ways for small groups or even individuals to craft items and participate in the economy, but large-scale production will dominate. These industries are costly both in time and space, and as such may be difficult to conceal and bootstrap.
 #### [Raw Resources](https://github.com/FailedIndustry/FailedIndustry/wiki/Resources)
 #### [Refinement](https://github.com/FailedIndustry/Industrial-Failure/wiki/Refining)
 #### [Producing components](https://github.com/FailedIndustry/Industrial-Failure/wiki/Production) (components can make more components too)
