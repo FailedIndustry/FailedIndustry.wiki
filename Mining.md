@@ -1,0 +1,1 @@
+Within caverns and select above-ground nodes, there are ore deposits that can be mined via an item that has the 'miner' attribute.
