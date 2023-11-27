@@ -6,4 +6,4 @@ Due to local fluctuations in production and requirements, the autocracy will be 
 
 ### [Citizen System](https://github.com/FailedIndustry/FailedIndustry/wiki/Citizen-System)
 ### [MP System](https://github.com/FailedIndustry/FailedIndustry/wiki/Military-Police)
-### [Autocratic System](https://github.com/FailedIndustry/FailedIndustry/wiki/Combine-System)
+### [Autocratic System](https://github.com/FailedIndustry/FailedIndustry/wiki/Autocratic-System)
