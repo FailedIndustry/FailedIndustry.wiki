@@ -1,9 +1,1 @@
-Civil Protection
-Have a system that is not totally god-like, but to where the commanders and administrators of the Civil Protection actually have to work towards the success of their department, efficiently managing resources, manpower, and other sources of power to achieve their goals. The incentive structure isn’t going to be meaningless positions and roleplay potential, but rather actual rewards. Primary incentive structure will be composed of increased pay and power (both of which can be translated into fulfilling the player’s goals).
-
-The Civil Protection force is going to have a lot of disadvantages, primarily that the resistance members won’t only be able to gain local superiority due to hitting one spot potentially, but can have total superiority depending on the time at which they strike because the number of Civil Protection units on the server will fluctuate. This needs to be remedied. First, the Civil Protection will have more resources, naturally. Secondly, large weapons will not be able to be concealed (anything larger than a pistol) (this can be coded by forcing the player to equip all their weapons (if applicable)) and cameras should be able to detect these and alert Civil Protection.
-
-The leader of the Civil Protection will be appointed by the CCA or outside Combine authority (to curtail the CCA’s power and keep it with the overall Combine). To somewhat mediate the removal of the superintelligence, we will try to allow for command of scanners and cameras (this may need to take form of them actually switching to a scanner character, but they will still act as their character). This is to make Civil Protection an actual faction and will fix a lot of problems that may occur with the necessary management of the faction that will now be delegated to the Civil Protection Force itself.
-
-Civil Protection should largely stay out of politics and remain as the strong executive force of the Union. They keep the citizenry in check and protect the CWU on missions to the outside. Since the OTA presence is greatly reduced, the Civil Protection largely serve the roles they once held.
-
+ 
