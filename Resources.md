@@ -6,7 +6,7 @@ TODO
 # General Pipeline
 1. [Raw Resources](https://github.com/FailedIndustry/Industrial-Failure/wiki/Mining)
 2. [Refinement](https://github.com/FailedIndustry/Industrial-Failure/wiki/Refining)
-3. [Producing components](https://github.com/FailedIndustry/Industrial-Failure/wiki/Production) (makes this into components and other things that can be directly used for crafting)
+3. [Producing components](https://github.com/FailedIndustry/Industrial-Failure/wiki/Production) (components can make more components too)
 4. Crafting end products
 
 # Scavenging
