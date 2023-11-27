@@ -1,4 +1,4 @@
-## The autocracy and base economic system
+## [The autocracy and base economic system](https://github.com/FailedIndustry/Industrial-Failure/wiki/Autocratic-Economy)
 The autocracy will be close to what a normal base economic system in a game will be (think vendors and such in other games). This means that they will be able to stabilize the economy to some extent with exports and imports and provide a consistent structure for jobs and progression.
 
 ## Currency
