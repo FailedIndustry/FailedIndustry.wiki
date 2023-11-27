@@ -1,2 +1,13 @@
-### [Autocratic Enconomy](https://github.com/FailedIndustry/FailedIndustry/wiki/Loyalist-economic-system)
+## The autocracy and base economic system
+The autocracy will be close to what a normal base economic system in a game will be (think vendors and such in other games). This means that they will be able to stabilize the economy to some extent with exports and imports and provide a consistent structure for jobs and progression.
+
+## Currency
+Like all other goods, currency can be manufactured. Certain safeguards can be put into protecting against counterfeit currencies, but that will reduce the efficacy of printing money. There aren't limitations on currency. Resistance groups can make their own currencies, (optimally) digital means of using currency can be implemented or enforced for better tracking, there is no limitations on inflation, etc.
+
+## Economic Pipelines
+The economic pipeline goes from ores in the ground to advanced machinery with multiple steps along the pipeline. Most steps can be reverted to some extent (for instance, you can get a firing piece out of a gun or alloys from components). 
+
+### Boot Strapping
+Most steps require significant capital investment to work efficiently, and that capital requires capital to be made. For instance, you need to mine ore with a pickaxe, put it in a furnace, and then use casts to efficiently make a pickaxe (let alone the furnace or other tools). For this reason, it is extremely hard to bootstrap an economic pipeline. Instead, cooperation, stealing, raiding, trading, scavenging, melting down, and using sub-par capital will be the bread and butter of even a limited upstart economic pipeline. This is the most relevant issue for resistance groups, as the autocracy can pull on its pre-existing manufacturing ability to produce capital for new pipelines.
+
 ### [Resources](https://github.com/FailedIndustry/FailedIndustry/wiki/Resources)
