@@ -4,9 +4,9 @@ There is actual resource acquisition and manufacturing that will take work and t
 TODO
 
 # General Pipeline
-1. Raw Resources
-2. Refinement
-3. Producing components (makes this into components and other things that can be directly used for crafting)
+1. [Raw Resources](https://github.com/FailedIndustry/Industrial-Failure/wiki/Mining)
+2. [Refinement](https://github.com/FailedIndustry/Industrial-Failure/wiki/Refining)
+3. [Producing components](https://github.com/FailedIndustry/Industrial-Failure/wiki/Production) (makes this into components and other things that can be directly used for crafting)
 4. Crafting end products
 
 # Scavenging
