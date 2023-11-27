@@ -5,7 +5,7 @@ The autocracy will be close to what a normal base economic system in a game will
 Like all other goods, currency can be manufactured. Certain safeguards can be put into protecting against counterfeit currencies, but that will reduce the efficacy of printing money. There aren't limitations on currency. Resistance groups can make their own currencies, (optimally) digital means of using currency can be implemented or enforced for better tracking, there is no limitations on inflation, etc.
 
 ## Economic Pipelines
-#### [Raw Resources](https://github.com/FailedIndustry/Industrial-Failure/wiki/Mining)
+#### [Raw Resources](https://github.com/FailedIndustry/FailedIndustry/wiki/Resources)
 #### [Refinement](https://github.com/FailedIndustry/Industrial-Failure/wiki/Refining)
 #### [Producing components](https://github.com/FailedIndustry/Industrial-Failure/wiki/Production) (components can make more components too)
 #### Crafting end products
@@ -13,5 +13,3 @@ Most steps can be reverted to some extent (for instance, you can get a firing pi
 
 ### Boot Strapping
 Most steps require significant capital investment to work efficiently, and that capital requires capital to be made. For instance, you need to mine ore with a pickaxe, put it in a furnace, and then use casts to efficiently make a pickaxe (let alone the furnace or other tools). For this reason, it is extremely hard to bootstrap an economic pipeline. Instead, cooperation, stealing, raiding, trading, scavenging, melting down, and using sub-par capital will be the bread and butter of even a limited upstart economic pipeline. This is the most relevant issue for resistance groups, as the autocracy can pull on its pre-existing manufacturing ability to produce capital for new pipelines.
-
-## [Resources](https://github.com/FailedIndustry/FailedIndustry/wiki/Resources)
