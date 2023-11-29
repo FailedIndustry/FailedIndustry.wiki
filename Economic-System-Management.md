@@ -1,0 +1,1 @@
+All items related to the economy will draw their values from a constants file (this will be linked when created). For instance, spawn rate, time to wait, resource yield, etc.
