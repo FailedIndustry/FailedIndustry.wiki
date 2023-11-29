@@ -22,8 +22,10 @@
 <summary><h2><a href="Economy">Economy</a></h2></summary>
 <h3><a href="Raw-Resources">Raw Resources</a></h3>
 <h4><a href="Mining">Mining</a></h4>
-<h4><a href="Scavenging">Scavenging</a></h4>
-<h3><a href="Refining">Refining</a></h3>
+<dl>
+<dd><h4><a href="Scavenging">Scavenging</a></h4></dd>
+<dd><h3><a href="Refining">Refining</a></h3></dd>
+<dl>
 <h3><a href="Production">Production</a></h3>
 <h3><a href="Autocratic-Economy">Autocratic Economy</a></h3>
 <h3><a href="Resistance-Economy">Resistance Economy</a></h3>
