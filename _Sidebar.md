@@ -7,6 +7,7 @@
 <h3><a href="Autocratic-System">Autocratic System</a></h3>
 <h3><a href="Autocratic-Economy">Autocratic-Economy</a></h3>
 <h3><a href="Citizen-System">Citizen System</a></h3>
+<h3><a href="Social-Enhancement">Social Enhancement</a></h3>
 <h3><a href="Military-Police">Military Police</a></h3>
 </details>
 <details>
