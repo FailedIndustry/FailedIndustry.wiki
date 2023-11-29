@@ -1,1 +1,1 @@
- 
+FAULT is the primary method by which the autocracy enforces its rule. Counter-insurgency operations, guarding places, patrolling, protecting administrators, and more are all functions of FAULT. Unlike regular police, they spend little to no time on each transaction as true loyalists are hard to come by, their equipment can be very costly, and their pay is relatively high. At least a majority of the paramilitary are expected to be trusted not to turn on the autocracy.
