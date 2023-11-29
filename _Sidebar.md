@@ -1,19 +1,19 @@
 # Failed Industry
-# [Systems & Structure](Overview)
-> ## [[The Environment and World]]
-> ## [[Autocracy]]
-> > ### [[Autocratic System]]
-> > ### [[Autocratic Economy]]
-> > ### [[Citizen System]]
-> > ### [[Military Police]]
-> ## [[Resistance]]
-> > ### [[Resistance ‐ Autocracy Balance]]
-> > ### [[Resistance Economy]]
-> ## [[Economy]]
-> > ### [[Raw Resources]]
-> > > #### [[Mining]]
-> > > #### [[Scavenging]]
-> > ### [[Refining]]
-> > ### [[Production]]
-> > ### [[Autocratic Economy]]
-> > ### [[Resistance Economy]]
+<h1><a href="Overview">Systems & Structure</a></h1>
+<h2><a href="../The Environment and World">The Environment and World</a></h2>
+<h2><a href="../Autocracy">Autocracy</a></h2>
+<h3><a href="../Autocratic System">Autocratic System</a></h3>
+<h3><a href="../Autocratic Economy">Autocratic Economy</a></h3>
+<h3><a href="../Citizen System">Citizen System</a></h3>
+<h3><a href="../Military Police">Military Police</a></h3>
+<h2><a href="../Resistance">Resistance</a></h2>
+<h3><a href="../Resistance ‐ Autocracy Balance">Resistance ‐ Autocracy Balance</a></h3>
+<h3><a href="../Resistance Economy">Resistance Economy</a></h3>
+<h2><a href="../Economy">Economy</a></h2>
+<h3><a href="../Raw Resources">Raw Resources</a></h3>
+<h4><a href="../Mining">Mining</a></h4>
+<h4><a href="../Scavenging">Scavenging</a></h4>
+<h3><a href="../Refining">Refining</a></h3>
+<h3><a href="../Production">Production</a></h3>
+<h3><a href="../Autocratic Economy">Autocratic Economy</a></h3>
+<h3><a href="../Resistance Economy">Resistance Economy</a></h3>
