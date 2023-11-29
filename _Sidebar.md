@@ -8,8 +8,8 @@
 <h3><a href="Autocratic-Economy">Autocratic-Economy</a></h3>
 <h3><a href="Citizen-System">Citizen System</a></h3>
 <h3><a href="Social-Enhancement">Social Enhancement</a></h3>
-<h3><a href="Military-Police">Military Police</a></h3>
 <h3><a href="Police">Police</a></h3>
+<h3><a href="F.A.U.L.T.">F.A.U.L.T.</a></h3>
 </details>
 <details>
 <summary><h2><a href="Resistance">Resistance</a></h2></summary>
