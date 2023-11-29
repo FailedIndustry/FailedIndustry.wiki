@@ -8,4 +8,3 @@ for i in {1..10}; do
     phase_one="$(echo "$phase_one" | sed "$sedstring")"
 done
 echo "$phase_one"
-
