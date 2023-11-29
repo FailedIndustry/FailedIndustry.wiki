@@ -1,10 +1,10 @@
 # Failed Industry
 <details>
-<summary><h1><a href="Overview">Systems & Structure</a></h1></summary>
-<h2><a href="../The Environment and World">The Environment and World</a></h2>
+<summary><h1 style="margin: 0px"><a href="Overview">Systems & Structure</a></h1></summary>
+<h2 style="margin: 0px"><a href="../The Environment and World">The Environment and World</a></h2>
 <details>
-<summary><h2><a href="../Autocracy">Autocracy</a></h2></summary>
-<h3><a href="../Autocratic System">Autocratic System</a></h3>
+<summary><h2 style="margin: 0px"><a href="../Autocracy">Autocracy</a></h2></summary>
+<h3 style="margin: 0px"><a href="../Autocratic System">Autocratic System</a></h3>
 <h3><a href="../Autocratic Economy">Autocratic Economy</a></h3>
 <h3><a href="../Citizen System">Citizen System</a></h3>
 <h3><a href="../Military Police">Military Police</a></h3>
