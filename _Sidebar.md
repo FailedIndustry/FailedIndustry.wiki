@@ -16,4 +16,4 @@
 > > ### [[Refining]]
 > > ### [[Production]]
 > > ### [[Autocratic Economy]]
-> > #### [[Resistance Economy]]
+> > ### [[Resistance Economy]]
