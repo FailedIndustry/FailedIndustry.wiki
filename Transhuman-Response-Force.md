@@ -1,0 +1,2 @@
+## Transhuman Response Force
+A small number of transhumanist forces are created in situ (for balance purposes) with expensive equipment and strong loyalties to the autocracy to provide the last defense against coups. These forces are often used in combination with heavy defenses and small combat-width locations to reduce the efficacy of other forces.
