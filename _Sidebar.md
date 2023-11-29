@@ -1,19 +1,11 @@
-# Failed Industry
-# [Systems & Structure](Overview)
-> ## [[The Environment and World]]
-> ## [[Autocracy]]
-> > ### [[Autocratic System]]
-> > ### [[Autocratic Economy]]
-> > ### [[Citizen System]]
-> > ### [[Military Police]]
-> ## [[Resistance]]
-> > ### [[Resistance ‐ Autocracy Balance]]
-> > ### [[Resistance Economy]]
-> ## [[Economy]]
-> > ### [[Raw Resources]]
-> > > #### [[Mining]]
-> > > #### [[Scavenging]]
-> > ### [[Refining]]
-> > ### [[Production]]
-> > ### [[Autocratic Economy]]
-> > ### [[Resistance Economy]]
+echo  | sed s/^#<\(.*\)/<h1><\1<\/h1>/
+echo  | sed s/^##<\(.*\)/<h2><\1<\/h2>/
+echo  | sed s/^###<\(.*\)/<h3><\1<\/h3>/
+echo  | sed s/^####<\(.*\)/<h4><\1<\/h4>/
+echo  | sed s/^#####<\(.*\)/<h5><\1<\/h5>/
+echo  | sed s/^######<\(.*\)/<h6><\1<\/h6>/
+echo  | sed s/^#######<\(.*\)/<h7><\1<\/h7>/
+echo  | sed s/^########<\(.*\)/<h8><\1<\/h8>/
+echo  | sed s/^#########<\(.*\)/<h9><\1<\/h9>/
+echo  | sed s/^##########<\(.*\)/<h10><\1<\/h10>/
+
