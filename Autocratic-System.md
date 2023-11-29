@@ -4,7 +4,7 @@ Loyalists are a catch-all term for those who are actively progressing the intere
 # Political / Administration
 The autocracy will have to make decisions on inflation, job positions, imports, exports, laws, resource allocation, and more. These responsibilities must fall to someone, and that is where the administrative portion of the autocracy comes into play. Complex structures will develop, like ministries, directors, managers, etc. 
 
-# Internal Security
+# [[Internal Security]]
 This force comprises detectives and investigators who attempt to root out corruption, stop coup attempts, discover underground insurgents, and more.
 
 # Forces
