@@ -1,30 +1,30 @@
 # Failed Industry
 <details>
 <summary><h1><a href="Overview">Systems & Structure</a></h1></summary>
-<h2 style="margin: 0px"><a href="../The Environment and World">The Environment and World</a></h2>
+<h2 style="margin: 0px"><a href="The-Environment-and-World">The Environment and World</a></h2>
 <details>
-<summary><h2 style="margin: 0px"><a href="../Autocracy">Autocracy</a></h2></summary>
-<h3 style="margin: 0px"><a href="../Autocratic-System">Autocratic System</a></h3>
-<h3><a href="../Autocratic-Economy">Autocratic-Economy</a></h3>
-<h3><a href="../Citizen-System">Citizen System</a></h3>
-<h3><a href="../Military-Police">Military Police</a></h3>
+<summary><h2><a href="Autocracy">Autocracy</a></h2></summary>
+<h3><a href="Autocratic-System">Autocratic System</a></h3>
+<h3><a href="Autocratic-Economy">Autocratic-Economy</a></h3>
+<h3><a href="Citizen-System">Citizen System</a></h3>
+<h3><a href="Military-Police">Military Police</a></h3>
 </details>
 <details>
-<summary><h2><a href="../Resistance">Resistance</a></h2></summary>
-<h3><a href="../Resistance-‐-Autocracy Balance">Resistance ‐ Autocracy Balance</a></h3>
-<h3><a href="../Resistance-Economy">Resistance Economy</a></h3>
+<summary><h2><a href="Resistance">Resistance</a></h2></summary>
+<h3><a href="Resistance-‐-Autocracy Balance">Resistance ‐ Autocracy Balance</a></h3>
+<h3><a href="Resistance-Economy">Resistance Economy</a></h3>
 </details>
 <details>
-<summary><h2><a href="../Economy">Economy</a></h2></summary>
-<h3><a href="../Raw-Resources">Raw Resources</a></h3>
-<h4><a href="../Mining">Mining</a></h4>
-<h4><a href="../Scavenging">Scavenging</a></h4>
-<h3><a href="../Refining">Refining</a></h3>
-<h3><a href="../Production">Production</a></h3>
-<h3><a href="../Autocratic-Economy">Autocratic Economy</a></h3>
-<h3><a href="../Resistance-Economy">Resistance Economy</a></h3>
+<summary><h2><a href="Economy">Economy</a></h2></summary>
+<h3><a href="Raw-Resources">Raw Resources</a></h3>
+<h4><a href="Mining">Mining</a></h4>
+<h4><a href="Scavenging">Scavenging</a></h4>
+<h3><a href="Refining">Refining</a></h3>
+<h3><a href="Production">Production</a></h3>
+<h3><a href="Autocratic-Economy">Autocratic Economy</a></h3>
+<h3><a href="Resistance-Economy">Resistance Economy</a></h3>
 </details>
 </details>
 <details>
-<summary><h1><a href="../Implementation">Implementation</a></h1></summary>
-<h3><a href="../Economic-System-Management">Economic System Management</a></h3>
+<summary><h1><a href="Implementation">Implementation</a></h1></summary>
+<h3><a href="Economic-System-Management">Economic System Management</a></h3>
