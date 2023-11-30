@@ -36,4 +36,4 @@
 <h3><a href="Economic-System-Management">Economic System Management</a></h3>
 <h3><a href="Root-Hierarchy">Root Hierarchy</a></h3>
 <h3><a href="Multiplayer">Multiplayer</a></h3>
-<h3><a href="Root-Hierarchy">Item Functionality</a></h3>
+<h3><a href="Item-Functionality">Item Functionality</a></h3>
